@@ -1,0 +1,6 @@
+node_modules
+.turbo
+dist
+.output
+coverage
+apps/web/src/routeTree.gen.ts

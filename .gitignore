@@ -1,0 +1,20 @@
+# Ides
+.idea/
+.vscode/
+
+# Enviroment
+.env
+*.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+.pnpm-debug.log*
+
+# Build outputs
+dist/
+.output/
+.turbo/
+build/
+coverage/
+*.tsbuildinfo

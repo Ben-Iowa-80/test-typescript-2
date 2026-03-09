@@ -1,0 +1,26 @@
+# Ides
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Enviroment And Secrets
+.env
+*.env.*
+!.env.example*
+.git/
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.output/
+.turbo/
+build/
+*.tsbuildinfo
+
+# Lockfiles
+pnpm-lock.yaml
+package-lock.json
+yarn.lock

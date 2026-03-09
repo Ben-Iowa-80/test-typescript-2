@@ -1,0 +1,12 @@
+{
+  "name": "@repo/typescript-config",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./base.json": "./base.json",
+    "./node-app.json": "./node-app.json",
+    "./node-lib.json": "./node-lib.json",
+    "./web.json": "./web.json"
+  }
+}
